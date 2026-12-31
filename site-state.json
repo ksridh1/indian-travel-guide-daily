@@ -41,14 +41,14 @@
   "times": "",
   "gamble": false
  },
- "swarnagiri https://swarnagiri.org/faq": {
+ "swarnagiri https://swarnagiri.org/": {
   "st": 200,
   "host": "swarnagiri.org",
   "title": "Swarnagiri Devasthanam",
   "times": "",
   "gamble": false
  },
- "swarnagiri https://swarnagiri.org/": {
+ "swarnagiri https://swarnagiri.org/faq": {
   "st": 200,
   "host": "swarnagiri.org",
   "title": "Swarnagiri Devasthanam",
@@ -62,10 +62,24 @@
   "times": "",
   "gamble": false
  },
+ "sharanabasaveshwara https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Kalaburagi/ALL-EYES-ON-203RD-SHARANABASAVESHWAR-YATRA-AND-RATHOTSAVA": {
+  "st": 200,
+  "host": "magzter.com",
+  "title": "All eyes on 203rd Sharanabasaveshwar Yatra and Rathotsava | The New Indian Express Kalaburagi - news",
+  "times": "",
+  "gamble": false
+ },
  "mantralayam https://srsmatha.org/": {
   "st": 200,
   "host": "srsmatha.org",
   "title": "Welcome to Sri Raghavendra Swamy Matha Mantralayam",
+  "times": "",
+  "gamble": false
+ },
+ "hampi https://particle.news/story/outer-wall-of-500-year-old-structure-collapses-at-hampis-virupaksha-temple": {
+  "st": 200,
+  "host": "particle.news",
+  "title": "Particle: Outer Wall of 500-Year-Old Structure Collapses at Hampi’s Virupaksha Temple",
   "times": "",
   "gamble": false
  },
@@ -76,24 +90,10 @@
   "times": "1230pm 12:30pm 12pm 130pm 1:30pm 230pm 545am 5:00am 5am 630pm 830pm 9:00pm 9pm",
   "gamble": false
  },
- "hampi https://particle.news/story/outer-wall-of-500-year-old-structure-collapses-at-hampis-virupaksha-temple": {
-  "st": 200,
-  "host": "particle.news",
-  "title": "Particle: Outer Wall of 500-Year-Old Structure Collapses at Hampi’s Virupaksha Temple",
-  "times": "",
-  "gamble": false
- },
  "gokarna https://www.srigokarna.org/": {
   "st": 200,
   "host": "srigokarna.org",
   "title": "Sri Gokarna Mahabala Deva | Official website Gokarna Mahabala Temple",
-  "times": "",
-  "gamble": false
- },
- "sharanabasaveshwara https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Kalaburagi/ALL-EYES-ON-203RD-SHARANABASAVESHWAR-YATRA-AND-RATHOTSAVA": {
-  "st": 200,
-  "host": "magzter.com",
-  "title": "All eyes on 203rd Sharanabasaveshwar Yatra and Rathotsava | The New Indian Express Kalaburagi - news",
   "times": "",
   "gamble": false
  },
@@ -104,25 +104,11 @@
   "times": "0500pm 0600am 1230pm",
   "gamble": false
  },
- "hampi https://karnatakatourism.org/en/attractions/virupaksha-temple/": {
-  "st": 200,
-  "host": "karnatakatourism.org",
-  "title": "Virupaksha Temple - Karnataka Tourism",
-  "times": "",
-  "gamble": false
- },
  "sharanabasaveshwara https://www.bhaktibharat.com/en/mandir/sharan-basaveshwara-temple": {
   "st": 200,
   "host": "bhaktibharat.com",
   "title": "Sharan Basaveshwara Temple | शरण बसवेश्वर मंदिर | Kalaburagi Karnataka - BhaktiBharat.com",
   "times": "16:06pm 5:00am 9:00pm",
-  "gamble": false
- },
- "hampi https://karnatakatourism.org/en/destinations/hampi/": {
-  "st": 200,
-  "host": "karnatakatourism.org",
-  "title": "Hampi – Places to Visit, History &amp; Travel Guide | Karnataka Tourism",
-  "times": "11:30am 1:00pm 2:00pm 3:30pm 5:00pm 6:00am 6:30pm 8:00am 9:00pm",
   "gamble": false
  },
  "murudeshwar https://murudeshwar.co.in/blog/murudeshwar-temple-history-and-significance": {
@@ -132,11 +118,11 @@
   "times": "12:00pm 12:15pm 1:00pm 3:00pm 5:00pm 5:30am 5pm 6:00am 6:30am 7:00am 7:00pm 7:15pm 7:30am 7am 8:00pm 8:15pm 8:30pm 8pm",
   "gamble": false
  },
- "madurai https://shubhpanchang.com/temples/meenakshi-amman-temple": {
+ "hampi https://karnatakatourism.org/en/attractions/virupaksha-temple/": {
   "st": 200,
-  "host": "shubhpanchang.com",
-  "title": "Meenakshi Amman Temple: Temple Guide | Shubh Panchang",
-  "times": "04:30pm 05:00am 05:30pm 06:30am 07:30am 09:15pm 10:00pm 10:30am 11:30am 12:30pm 4:00pm 5:00am",
+  "host": "karnatakatourism.org",
+  "title": "Virupaksha Temple - Karnataka Tourism",
+  "times": "",
   "gamble": false
  },
  "tirumala https://www.tirumala.org/": {
@@ -146,6 +132,13 @@
   "times": "9:30am",
   "gamble": false
  },
+ "gokarna https://karnatakatourism.org/en/attractions/mahabaleshwar-temple-gokarna/": {
+  "st": 200,
+  "host": "karnatakatourism.org",
+  "title": "Mahabaleshwar Temple Gokarna",
+  "times": "12:30pm 5:00pm 6:00am 8:00pm 8pm",
+  "gamble": false
+ },
  "udupi https://newskarnataka.com/udupi/udupi-sri-krishna-mutt-enforces-strict-dress-code-for-devotees/20012026/": {
   "st": 200,
   "host": "newskarnataka.com",
@@ -153,11 +146,18 @@
   "times": "1100am 4:51pm",
   "gamble": false
  },
- "rameswaram https://www.thomascook.in/blog/india-holidays/rameshwaram-temple-guide-timings-darshan/": {
+ "madurai https://shubhpanchang.com/temples/meenakshi-amman-temple": {
   "st": 200,
-  "host": "thomascook.in",
-  "title": "Rameshwaram Temple Guide: Timings, Darshan &amp; Places to Visit",
-  "times": "12:30pm 1:00pm 1pm 3:00pm 3:15pm 3pm 5:00am 5:30am 5am 7:00pm 8:00am 8:00pm 8pm 9:14pm",
+  "host": "shubhpanchang.com",
+  "title": "Meenakshi Amman Temple: Temple Guide | Shubh Panchang",
+  "times": "04:30pm 05:00am 05:30pm 06:30am 07:30am 09:15pm 10:00pm 10:30am 11:30am 12:30pm 4:00pm 5:00am",
+  "gamble": false
+ },
+ "hampi https://karnatakatourism.org/en/destinations/hampi/": {
+  "st": 200,
+  "host": "karnatakatourism.org",
+  "title": "Hampi – Places to Visit, History &amp; Travel Guide | Karnataka Tourism",
+  "times": "11:30am 1:00pm 2:00pm 3:30pm 5:00pm 6:00am 6:30pm 8:00am 9:00pm",
   "gamble": false
  },
  "ganagapura https://www.karnataka.com/gulbarga/gangapur-dattatreya-temple/": {
@@ -165,13 +165,6 @@
   "host": "karnataka.com",
   "title": "All About Ganagapur Dattatreya Temple - History, Rituals &amp; Beliefs",
   "times": "3am 6am 6pm 9pm",
-  "gamble": false
- },
- "gokarna https://karnatakatourism.org/en/attractions/mahabaleshwar-temple-gokarna/": {
-  "st": 200,
-  "host": "karnatakatourism.org",
-  "title": "Mahabaleshwar Temple Gokarna",
-  "times": "12:30pm 5:00pm 6:00am 8:00pm 8pm",
   "gamble": false
  },
  "murudeshwar https://www.karavalibooking.com/blog-murdeshwar-temple-guide.html": {
@@ -185,6 +178,20 @@
   "st": 200,
   "host": "srikshetrahoranadu.com",
   "title": "SRI KSHETRA HORANADU",
+  "times": "",
+  "gamble": false
+ },
+ "rameswaram https://www.thomascook.in/blog/india-holidays/rameshwaram-temple-guide-timings-darshan/": {
+  "st": 200,
+  "host": "thomascook.in",
+  "title": "Rameshwaram Temple Guide: Timings, Darshan &amp; Places to Visit",
+  "times": "12:30pm 1:00pm 1pm 3:00pm 3:15pm 3pm 5:00am 5:30am 5am 7:00pm 8:00am 8:00pm 8pm 9:14pm",
+  "gamble": false
+ },
+ "sringeri https://www.sringeri.net/": {
+  "st": 200,
+  "host": "sringeri.net",
+  "title": "Sri Sringeri Sharada Peetham",
   "times": "",
   "gamble": false
  },
@@ -202,38 +209,10 @@
   "times": "02:30pm 05:00pm 06:30am 08:30pm 09:30am 11:00am 12:00pm 12:30pm 2pm 4pm 5:00pm 6:30am 8:30pm 9pm",
   "gamble": false
  },
- "sringeri https://www.sringeri.net/": {
-  "st": 200,
-  "host": "sringeri.net",
-  "title": "Sri Sringeri Sharada Peetham",
-  "times": "",
-  "gamble": false
- },
  "tirumala https://ttdevasthanams.ap.gov.in/": {
   "st": 200,
   "host": "ttdevasthanams.ap.gov.in",
   "title": "Tirumala Tirupati Devasthanams(Official Booking Portal)",
-  "times": "",
-  "gamble": false
- },
- "sripuram https://www.sripuram.org/sripuram-facilities": {
-  "st": 200,
-  "host": "sripuram.org",
-  "title": "Sripuram Sri Lakshmi Narayani Golden Temple",
-  "times": "",
-  "gamble": false
- },
- "sripuram https://www.sripuram.org/dress-code": {
-  "st": 200,
-  "host": "sripuram.org",
-  "title": "Sripuram Sri Lakshmi Narayani Golden Temple",
-  "times": "",
-  "gamble": false
- },
- "sripuram https://www.sripuram.org/sripuram-darshan-timings": {
-  "st": 200,
-  "host": "sripuram.org",
-  "title": "Sripuram Sri Lakshmi Narayani Golden Temple",
   "times": "",
   "gamble": false
  },
@@ -251,17 +230,17 @@
   "times": "",
   "gamble": false
  },
- "sabarimala https://sabarimalaonline.org/": {
-  "st": 403,
-  "host": "sabarimalaonline.org",
-  "title": "Human Verification",
+ "sripuram https://www.sripuram.org/sripuram-facilities": {
+  "st": 200,
+  "host": "sripuram.org",
+  "title": "Sripuram Sri Lakshmi Narayani Golden Temple",
   "times": "",
   "gamble": false
  },
- "sabarimala https://www.thehawk.in/news/states-and-uts/kerala/sabarimala-spot-booking-ends-24000-slots-transferred-to-virtual-queue-for-makaravilakku-season": {
-  "st": 403,
-  "host": "thehawk.in",
-  "title": "Just a moment...",
+ "sripuram https://www.sripuram.org/sripuram-darshan-timings": {
+  "st": 200,
+  "host": "sripuram.org",
+  "title": "Sripuram Sri Lakshmi Narayani Golden Temple",
   "times": "",
   "gamble": false
  },
@@ -272,10 +251,31 @@
   "times": "",
   "gamble": false
  },
+ "sripuram https://www.sripuram.org/dress-code": {
+  "st": 200,
+  "host": "sripuram.org",
+  "title": "Sripuram Sri Lakshmi Narayani Golden Temple",
+  "times": "",
+  "gamble": false
+ },
+ "sabarimala https://sabarimalaonline.org/": {
+  "st": 403,
+  "host": "sabarimalaonline.org",
+  "title": "Human Verification",
+  "times": "",
+  "gamble": false
+ },
  "guruvayur https://guruvayurdevaswom.in/": {
   "st": 403,
   "host": "guruvayurdevaswom.in",
   "title": "Guruvayur Devaswom-Guruvayur(Official Website)",
+  "times": "",
+  "gamble": false
+ },
+ "sabarimala https://www.thehawk.in/news/states-and-uts/kerala/sabarimala-spot-booking-ends-24000-slots-transferred-to-virtual-queue-for-makaravilakku-season": {
+  "st": 403,
+  "host": "thehawk.in",
+  "title": "Just a moment...",
   "times": "",
   "gamble": false
  },
@@ -307,18 +307,18 @@
   "times": "",
   "gamble": false
  },
- "bhimashankar https://www.hexahome.in/blog/guides/bhimashankar-jyotirlinga-how-to-reach/": {
-  "st": 200,
-  "host": "hexahome.in",
-  "title": "Bhimashankar Jyotirlinga How to Reach: Pune, 111 km by Road",
-  "times": "11am 5am 7am 930pm",
-  "gamble": false
- },
  "shirdi https://sai.org.in/en/faq": {
   "st": 200,
   "host": "sai.org.in",
   "title": "Sai Baba Sansthan FAQ - Shree Saibaba Sansthan Trust, Shirdi",
   "times": "06:00am 10:00am 10:00pm 9:30pm",
+  "gamble": false
+ },
+ "bhimashankar https://www.hexahome.in/blog/guides/bhimashankar-jyotirlinga-how-to-reach/": {
+  "st": 200,
+  "host": "hexahome.in",
+  "title": "Bhimashankar Jyotirlinga How to Reach: Pune, 111 km by Road",
+  "times": "11am 5am 7am 930pm",
   "gamble": false
  },
  "pandharpur https://www.punekarnews.in/pandharpur-vitthal-temple-revises-darshan-rules-for-december-20-31-padya-puja-suspended/": {
@@ -328,24 +328,10 @@
   "times": "10am 4pm 6pm",
   "gamble": false
  },
- "shirdi https://sai.org.in/": {
-  "st": 200,
-  "host": "sai.org.in",
-  "title": "Shree Saibaba Sansthan Trust, Shirdi, Ahmednagar, Maharashtra",
-  "times": "10:00pm 11:30am 12:00pm 4:00pm 4:45am 5:00am 5:15am 5:50am 6:20am 6:25am",
-  "gamble": false
- },
- "thiruvananthapuram https://www.savaari.com/blog/?p=39871": {
-  "st": 200,
-  "host": "savaari.com",
-  "title": "Padmanabhaswamy Temple: Timings, Dress Code &amp; What to See",
-  "times": "10:00am 11:45am 12:00pm 3:30am 4:00pm 4:30pm 4:45am 4:45pm 5:00am 5:00pm 5:15pm 5:30am 6:00am 6:00pm 6:15pm 6:30am 6:45pm 7:00am 7:20pm 8:00pm 8:30am 8:30pm 9:00am 9:00pm 9:30pm",
-  "gamble": false
- },
  "kolhapur https://www.mahalaxmikolhapur.com/": {
   "st": 200,
   "host": "mahalaxmikolhapur.com",
-  "title": "Index of /",
+  "title": "Shree Karveer Niwasini Ambabai Mahalaxmi",
   "times": "",
   "gamble": false
  },
@@ -363,6 +349,20 @@
   "times": "",
   "gamble": false
  },
+ "shirdi https://sai.org.in/": {
+  "st": 200,
+  "host": "sai.org.in",
+  "title": "Shree Saibaba Sansthan Trust, Shirdi, Ahmednagar, Maharashtra",
+  "times": "10:00pm 11:30am 12:00pm 4:00pm 4:45am 5:00am 5:15am 5:50am 6:20am 6:25am",
+  "gamble": false
+ },
+ "thiruvananthapuram https://www.savaari.com/blog/?p=39871": {
+  "st": 200,
+  "host": "savaari.com",
+  "title": "Padmanabhaswamy Temple: Timings, Dress Code &amp; What to See",
+  "times": "10:00am 11:45am 12:00pm 3:30am 4:00pm 4:30pm 4:45am 4:45pm 5:00am 5:00pm 5:15pm 5:30am 6:00am 6:00pm 6:15pm 6:30am 6:45pm 7:00am 7:20pm 8:00pm 8:30am 8:30pm 9:00am 9:00pm 9:30pm",
+  "gamble": false
+ },
  "trimbakeshwar https://www.trimbakeshwartrust.com/": {
   "st": 200,
   "host": "trimbakeshwartrust.com",
@@ -375,6 +375,13 @@
   "host": "vitthalrukminimandir.org",
   "title": "Shri Vitthal Rukmini Temple, Pandharpur",
   "times": "10:00am 10:45am 11:00am 12:00am 1:00am 4:00am 4:40pm 5:00pm 5:30am 6:00pm 6:45pm 7:00pm",
+  "gamble": false
+ },
+ "grishneshwar https://tripsaffron.com/blog/grishneshwar/grishneshwar-temple-darshan-timings-garbhagriha-entry-rules-abhishek": {
+  "st": 200,
+  "host": "tripsaffron.com",
+  "title": "TripSaffron — Grishneshwar Darshan Timings — Sanctum Rules &amp; Abhishek (2026)",
+  "times": "10:00am 10:00pm 11:00am 11:00pm 1:00pm 2:00pm 3:00am 4:00am 4:30am 5:30am 6:00am 6:00pm 7:00pm 7:30pm 7pm 8:00am 8:00pm 9:30pm",
   "gamble": false
  },
  "somnath https://somnath.org/": {
@@ -391,25 +398,18 @@
   "times": "",
   "gamble": false
  },
- "grishneshwar https://tripsaffron.com/blog/grishneshwar/grishneshwar-temple-darshan-timings-garbhagriha-entry-rules-abhishek": {
+ "khatu https://blog.yatradham.org/khatu-shyam-ji-temple-timings/": {
   "st": 200,
-  "host": "tripsaffron.com",
-  "title": "TripSaffron — Grishneshwar Darshan Timings — Sanctum Rules &amp; Abhishek (2026)",
-  "times": "10:00am 10:00pm 11:00am 11:00pm 1:00pm 2:00pm 3:00am 4:00am 4:30am 5:30am 6:00am 6:00pm 7:00pm 7:30pm 7pm 8:00am 8:00pm 9:30pm",
-  "gamble": false
- },
- "somnath https://somnath.org/faq": {
-  "st": 200,
-  "host": "somnath.org",
-  "title": "Jay Somnath | Somnath.org",
-  "times": "03:30pm 08:30am 10:00pm 6:00am 7:00am 7:00pm 8:00pm 9:00pm",
+  "host": "blog.yatradham.org",
+  "title": "One moment, please...",
+  "times": "",
   "gamble": false
  },
  "dwarka https://deshgujarat.com/2026/06/13/dwarkadhish-temple-revises-darshan-timings-amid-adhika-maas-devotee-rush/": {
   "st": 200,
   "host": "deshgujarat.com",
-  "title": "One moment, please...",
-  "times": "",
+  "title": "Dwarkadhish Temple Revises Darshan Timings Amid Adhika Maas Devotee Rush - DeshGujarat",
+  "times": "4pm 5pm 7am",
   "gamble": false
  },
  "ambaji https://ambajitemple.in/": {
@@ -419,18 +419,11 @@
   "times": "09:00am",
   "gamble": false
  },
- "khatu https://blog.yatradham.org/khatu-shyam-ji-temple-timings/": {
+ "somnath https://somnath.org/faq": {
   "st": 200,
-  "host": "blog.yatradham.org",
-  "title": "One moment, please...",
-  "times": "",
-  "gamble": false
- },
- "ujjain https://english.dainikjagranmpcg.com/states/madhya-pradesh/mahakaleshwar-temple-darshan-protocol-entry-suspended-from-december-25-to/article-52870": {
-  "st": 200,
-  "host": "english.dainikjagranmpcg.com",
-  "title": "Mahakal Temple Darshan: New Year 2027 Arrangements - Dainik Jagran English",
-  "times": "4am",
+  "host": "somnath.org",
+  "title": "Jay Somnath | Somnath.org",
+  "times": "03:30pm 08:30am 10:00pm 6:00am 7:00am 7:00pm 8:00pm 9:00pm",
   "gamble": false
  },
  "junagadh https://udankhatola.com/": {
@@ -440,18 +433,18 @@
   "times": "5:30pm 7:30am",
   "gamble": false
  },
+ "ujjain https://english.dainikjagranmpcg.com/states/madhya-pradesh/mahakaleshwar-temple-darshan-protocol-entry-suspended-from-december-25-to/article-52870": {
+  "st": 200,
+  "host": "english.dainikjagranmpcg.com",
+  "title": "Mahakal Temple Darshan: New Year 2027 Arrangements - Dainik Jagran English",
+  "times": "4am",
+  "gamble": false
+ },
  "dwarka https://www.dwarkadhish.org/": {
   "st": 200,
   "host": "dwarkadhish.org",
   "title": "Dwarkadhish &#8211; Dwarkadhish",
   "times": "",
-  "gamble": false
- },
- "kashi https://www.shrikashivishwanath.org/": {
-  "st": 200,
-  "host": "shrikashivishwanath.org",
-  "title": "Shri Kashi Vishwanath Official Web Portal",
-  "times": "6pm 9am",
   "gamble": false
  },
  "kashi https://www.hexahome.in/blog/guides/kashi-vishwanath-nearest-railway-station/": {
@@ -461,17 +454,31 @@
   "times": "10:15pm 11:00am 11:00pm 11:15am 11pm 12:20pm 2:30am 3:00am 3am 4:00am 4am 6am 7:00pm 8:15pm 9:00pm 9pm",
   "gamble": false
  },
- "ujjain https://www.shrimahakaleshwar.mp.gov.in/": {
+ "kashi https://www.shrikashivishwanath.org/": {
   "st": 200,
-  "host": "shrimahakaleshwar.mp.gov.in",
-  "title": "Shri Mahakaleshwar Jyotirlinga, Ujjain",
-  "times": "",
+  "host": "shrikashivishwanath.org",
+  "title": "Shri Kashi Vishwanath Official Web Portal",
+  "times": "6pm 9am",
   "gamble": false
  },
  "ayodhya https://online.srjbtkshetra.org/": {
   "st": 403,
   "host": "online.srjbtkshetra.org",
   "title": "Shri Ram Janmbhoomi Teerth Kshetra(Official Booking Portal)",
+  "times": "",
+  "gamble": false
+ },
+ "nathdwara https://www.nathdwaratemple.org/": {
+  "st": 200,
+  "host": "nathdwaratemple.org",
+  "title": "Welcome to Shrinathji Temple, Nathdwara | Official Web Site",
+  "times": "",
+  "gamble": false
+ },
+ "ujjain https://www.shrimahakaleshwar.mp.gov.in/": {
+  "st": 200,
+  "host": "shrimahakaleshwar.mp.gov.in",
+  "title": "Shri Mahakaleshwar Jyotirlinga, Ujjain",
   "times": "",
   "gamble": false
  },
@@ -482,11 +489,11 @@
   "times": "10:30pm 10pm 11:30am 12:30pm 12pm 1:30pm 1:35pm 3:45am 4:30am 4:40am 4:55pm 4am 6:30am 7am 8:10am 8am 9:30pm",
   "gamble": false
  },
- "nathdwara https://www.nathdwaratemple.org/": {
+ "ayodhya https://organiser.org/2026/10/19/415571/culture/ayodhya-ram-mandir-sugam-darshan-overhaul-90-day-window-7-stage-release-and-same-day-tatkal-passes-announced/": {
   "st": 200,
-  "host": "nathdwaratemple.org",
-  "title": "Welcome to Shrinathji Temple, Nathdwara | Official Web Site",
-  "times": "",
+  "host": "organiser.org",
+  "title": "Ram Mandir Trust overhauls pass system: Check details here",
+  "times": "08:00am 11pm",
   "gamble": false
  },
  "omkareshwar https://shriomkareshwar.org/FAQ.aspx": {
@@ -494,13 +501,6 @@
   "host": "shriomkareshwar.org",
   "title": "FAQ-Shri Omkareshwar jyotirlinga 'Official Website'",
   "times": "01:15pm 04:00pm 04:30am 04:30pm 05:00am 09:30pm 10:00am 10:00pm 10:30pm 12:20pm 3:00pm 5:00pm 7:00pm 8:30pm 8am 8pm 9:00pm 9:35pm",
-  "gamble": false
- },
- "ayodhya https://organiser.org/2026/10/19/415571/culture/ayodhya-ram-mandir-sugam-darshan-overhaul-90-day-window-7-stage-release-and-same-day-tatkal-passes-announced/": {
-  "st": 200,
-  "host": "organiser.org",
-  "title": "Ram Mandir Trust overhauls pass system: Check details here",
-  "times": "08:00am 11pm",
   "gamble": false
  },
  "ayodhya https://srjbtkshetra.org/": {
@@ -531,7 +531,7 @@
   "times": "10:00am 11:00am 12:00pm 12:30pm 12:45pm 1:00pm 1:30pm 2:00pm 30pm 3:30pm 45am 4:00am 4:00pm 4:30am 4:30pm 4am 5:00am 5:00pm 5:30am 5:30pm 5:45pm 6:00am 6:00pm 6:30pm 7:00pm 7:15am 7:30pm 7:45am 8:00am 8:00pm 8:15pm 8:30am 8:30pm 8:45am 9:00am 9:30pm",
   "gamble": false
  },
- "kedarnath https://badrinath-kedarnath.gov.in/": {
+ "badrinath https://badrinath-kedarnath.gov.in/": {
   "st": 200,
   "host": "badrinath-kedarnath.gov.in",
   "title": "Shri Badarinath Kedarnath Temple Committee",
@@ -552,14 +552,14 @@
   "times": "6:15am",
   "gamble": false
  },
- "badrinath https://badrinath-kedarnath.gov.in/": {
+ "badrinath https://registrationandtouristcare.uk.gov.in/": {
   "st": 200,
-  "host": "badrinath-kedarnath.gov.in",
-  "title": "Shri Badarinath Kedarnath Temple Committee",
-  "times": "10am 5pm",
+  "host": "registrationandtouristcare.uk.gov.in",
+  "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
+  "times": "",
   "gamble": false
  },
- "badrinath https://registrationandtouristcare.uk.gov.in/": {
+ "kedarnath https://registrationandtouristcare.uk.gov.in/": {
   "st": 200,
   "host": "registrationandtouristcare.uk.gov.in",
   "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
@@ -573,18 +573,25 @@
   "times": "5pm 9am",
   "gamble": false
  },
- "vaishnodevi https://online.maavaishnodevi.org/": {
-  "st": 405,
-  "host": "online.maavaishnodevi.org",
-  "title": "Shri Mata Vaishno Devi Shrine Board",
-  "times": "",
-  "gamble": false
- },
  "vaishnodevi https://www.maavaishnodevi.org/faq": {
   "st": 405,
   "host": "maavaishnodevi.org",
   "title": "General Information | Shri Mata Vaishno Devi Shrine Board",
   "times": "10:00am 10pm 530am 5:00pm 830pm",
+  "gamble": false
+ },
+ "gangotri https://registrationandtouristcare.uk.gov.in/": {
+  "st": 200,
+  "host": "registrationandtouristcare.uk.gov.in",
+  "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
+  "times": "",
+  "gamble": false
+ },
+ "vaishnodevi https://online.maavaishnodevi.org/": {
+  "st": 405,
+  "host": "online.maavaishnodevi.org",
+  "title": "Shri Mata Vaishno Devi Shrine Board",
+  "times": "",
   "gamble": false
  },
  "gangotri https://traveliciousbites.in/destinations/uttarakhand/char-dham-yatra-2027/": {
@@ -601,11 +608,18 @@
   "times": "",
   "gamble": false
  },
- "kedarnath https://registrationandtouristcare.uk.gov.in/": {
+ "yamunotri https://registrationandtouristcare.uk.gov.in/": {
   "st": 200,
   "host": "registrationandtouristcare.uk.gov.in",
   "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
   "times": "",
+  "gamble": false
+ },
+ "goldentemple https://www.skyscanner.co.in/destinations/advice/golden-temple-darshan-all-you-need-know": {
+  "st": 200,
+  "host": "skyscanner.co.in",
+  "title": "Golden Temple darshan guide: Everything you need to know",
+  "times": "3:30am 4:00am 6:00am",
   "gamble": false
  },
  "yamunotri https://traveliciousbites.in/destinations/uttarakhand/char-dham-yatra-2027/": {
@@ -615,25 +629,18 @@
   "times": "6:15am",
   "gamble": false
  },
- "gangotri https://registrationandtouristcare.uk.gov.in/": {
-  "st": 200,
-  "host": "registrationandtouristcare.uk.gov.in",
-  "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
-  "times": "",
-  "gamble": false
- },
- "yamunotri https://registrationandtouristcare.uk.gov.in/": {
-  "st": 200,
-  "host": "registrationandtouristcare.uk.gov.in",
-  "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
-  "times": "",
-  "gamble": false
- },
  "akshardham https://akshardham.com/": {
   "st": 200,
   "host": "akshardham.com",
   "title": "Swaminarayan Akshardham New Delhi",
   "times": "",
+  "gamble": false
+ },
+ "vaishnodevi https://northyatra.com/blog/vaishno-devi-helicopter-booking-2026": {
+  "st": 200,
+  "host": "northyatra.com",
+  "title": "Vaishno Devi Helicopter Booking 2026: Process &amp; Rules",
+  "times": "10:00am 10am 10pm 5am 8am",
   "gamble": false
  },
  "puri https://odishatv.in/odisha/fog-traffic-and-temple-crowds-puri-police-intensify-vigil-ahead-of-new-year-12953331": {
@@ -643,10 +650,10 @@
   "times": "",
   "gamble": false
  },
- "hemkund https://registrationandtouristcare.uk.gov.in/": {
+ "chintpurni https://matashrichintpurni.com/": {
   "st": 200,
-  "host": "registrationandtouristcare.uk.gov.in",
-  "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
+  "host": "matashrichintpurni.com",
+  "title": "Jai Mata Chintpurni Devi Ji",
   "times": "",
   "gamble": false
  },
@@ -657,46 +664,11 @@
   "times": "04:00pm 05:00am 10:00pm 1230pm 12:00pm 12:30pm 400pm 4:00pm 5:00am 5am 8:30pm",
   "gamble": false
  },
- "goldentemple https://www.skyscanner.co.in/destinations/advice/golden-temple-darshan-all-you-need-know": {
-  "st": 200,
-  "host": "skyscanner.co.in",
-  "title": "Golden Temple darshan guide: Everything you need to know",
-  "times": "3:30am 4:00am 6:00am",
-  "gamble": false
- },
- "chintpurni https://matashrichintpurni.com/": {
-  "st": 200,
-  "host": "matashrichintpurni.com",
-  "title": "Jai Mata Chintpurni Devi Ji",
-  "times": "",
-  "gamble": false
- },
  "rameswaram https://rameswaramramanathar.hrce.tn.gov.in/": {
   "st": 0,
   "host": "rameswaramramanathar.hrce.tn.gov.in",
   "title": "Arulmigu Ramanathaswamy Temple, Rameswaram - 623526, Ramanathapuram District [TM035671].,RAMESWARAM ",
   "times": "01:00pm 03:00pm 04:00am 08:00pm 100pm 1230pm 300pm 315pm 400am 500am 530am 600am 700pm 800pm 900pm",
-  "gamble": false
- },
- "chintpurni https://matashrichintpurni.com/sugam-darshan-pranali.php": {
-  "st": 200,
-  "host": "matashrichintpurni.com",
-  "title": "Sugam Darshan Pranali | Jai Mata Shri Chintpurni",
-  "times": "",
-  "gamble": false
- },
- "kamakhya https://www.maakamakhya.org/": {
-  "st": 200,
-  "host": "maakamakhya.org",
-  "title": "Maa Kamakhya Devalaya Offical Website",
-  "times": "1:00pm 2:30pm 5:15pm 5:30am 6:00am 6:00pm 7:30pm 8:00am 9:00am 9:26pm",
-  "gamble": false
- },
- "tiruvannamalai https://annamalaiyar.hrce.tn.gov.in/": {
-  "st": 0,
-  "host": "annamalaiyar.hrce.tn.gov.in",
-  "title": "Arulmigu Arunachaleswarar Temple, Tiruvannamalai - 606601, Tiruvannamalai District [TM020343].,Annam",
-  "times": "03:00pm 05:30am 08:00pm 530am 730pm 800pm",
   "gamble": false
  },
  "kamakhya https://www.sentinelassam.com/cities/guwahati-city/kamakhya-temple-to-shift-all-special-darshan-bookings-online-from-june-15-2026": {
@@ -706,6 +678,20 @@
   "times": "3:55am 6:00pm",
   "gamble": false
  },
+ "hemkund https://registrationandtouristcare.uk.gov.in/": {
+  "st": 200,
+  "host": "registrationandtouristcare.uk.gov.in",
+  "title": "Register for Char Dham & Hemkund Sahib Yatra Online | Uttarakhand Tourism",
+  "times": "",
+  "gamble": false
+ },
+ "tiruvannamalai https://annamalaiyar.hrce.tn.gov.in/": {
+  "st": 0,
+  "host": "annamalaiyar.hrce.tn.gov.in",
+  "title": "Arulmigu Arunachaleswarar Temple, Tiruvannamalai - 606601, Tiruvannamalai District [TM020343].,Annam",
+  "times": "03:00pm 05:30am 08:00pm 530am 730pm 800pm",
+  "gamble": false
+ },
  "srirangam https://srirangamranganathar.hrce.tn.gov.in/": {
   "st": 0,
   "host": "srirangamranganathar.hrce.tn.gov.in",
@@ -713,18 +699,11 @@
   "times": "02:15pm 05:30pm 06:00am 07:00pm 07:15am 09:00am 09:00pm 12:00pm 12:30pm",
   "gamble": false
  },
- "konark https://asi.paygov.org.in/asi-webapp/": {
+ "chintpurni https://matashrichintpurni.com/sugam-darshan-pranali.php": {
   "st": 200,
-  "host": "asi.paygov.org.in",
-  "title": "Indian Heritage",
+  "host": "matashrichintpurni.com",
+  "title": "Sugam Darshan Pranali | Jai Mata Shri Chintpurni",
   "times": "",
-  "gamble": false
- },
- "vaishnodevi https://northyatra.com/blog/vaishno-devi-helicopter-booking-2026": {
-  "st": 200,
-  "host": "northyatra.com",
-  "title": "Vaishno Devi Helicopter Booking 2026: Process &amp; Rules",
-  "times": "10:00am 10am 10pm 5am 8am",
   "gamble": false
  },
  "palani https://palanimurugan.hrce.tn.gov.in/": {
@@ -741,17 +720,24 @@
   "times": "0100am 0300am 0400am 04:00am 06:00am 06:00pm 07:00pm 0900pm 09:00pm 09:05pm 12:00pm 800pm",
   "gamble": false
  },
- "deoghar https://babadham.org/": {
+ "kamakhya https://www.maakamakhya.org/": {
   "st": 200,
-  "host": "babadham.org",
-  "title": "Baba Baidyanath Dham Temple, Deoghar | One of the Twelve Jyotirlingas",
-  "times": "4:00am 4am 9:00pm 9pm",
+  "host": "maakamakhya.org",
+  "title": "Maa Kamakhya Devalaya Offical Website",
+  "times": "1:00pm 2:30pm 5:15pm 5:30am 6:00am 6:00pm 7:30pm 8:00am 9:00am 9:26pm",
   "gamble": false
  },
  "tawang https://www.arunachalilp.com/": {
   "st": 403,
   "host": "arunachalilp.com",
   "title": "Attention Required! | Cloudflare",
+  "times": "",
+  "gamble": false
+ },
+ "konark https://asi.paygov.org.in/asi-webapp/": {
+  "st": 200,
+  "host": "asi.paygov.org.in",
+  "title": "Indian Heritage",
   "times": "",
   "gamble": false
  },
@@ -762,11 +748,11 @@
   "times": "",
   "gamble": true
  },
- "bodhgaya https://www.bodhgayatemple.com/temple-timing/": {
+ "deoghar https://babadham.org/": {
   "st": 200,
-  "host": "bodhgayatemple.com",
-  "title": "Temple Timing &#8211; Bodhgaya Temple",
-  "times": "05:00am 05:30am 06:00am 06:00pm 06:30pm 07:00pm 09:00pm 10:00am",
+  "host": "babadham.org",
+  "title": "Baba Baidyanath Dham Temple, Deoghar | One of the Twelve Jyotirlingas",
+  "times": "4:00am 4am 9:00pm 9pm",
   "gamble": false
  },
  "deoghar https://thejharkhandstory.co.in/shighradarshanam-of-deoghars-baba-baidyanath-hiked-to-rs-600-for-mahashivratri/": {
@@ -781,6 +767,13 @@
   "host": "thedivinetrails.com",
   "title": "Kalighat Kali Temple Timings: 2027 Darshan, Aarti, Metro",
   "times": "10:00am 10:30pm 11:30pm 12:00pm 12:30pm 1:00pm 2:00pm 3:00pm 3:30pm 4:00am 5:00am 5:00pm 5:30am 6:00am 6:30pm 7:00am 7:00pm 8:00pm 8:30am 8:45am 9:45am",
+  "gamble": false
+ },
+ "bodhgaya https://www.bodhgayatemple.com/temple-timing/": {
+  "st": 200,
+  "host": "bodhgayatemple.com",
+  "title": "Temple Timing &#8211; Bodhgaya Temple",
+  "times": "05:00am 05:30am 06:00am 06:00pm 06:30pm 07:00pm 09:00pm 10:00am",
   "gamble": false
  },
  "bodhgaya https://www.bodhgayatemple.com/": {
@@ -802,6 +795,13 @@
   "host": "gangasagar.in",
   "title": "Gangasagar Mela 2027",
   "times": "",
+  "gamble": false
+ },
+ "kedarnath https://badrinath-kedarnath.gov.in/": {
+  "st": 0,
+  "host": "badrinath-kedarnath.gov.in",
+  "title": "Shri Badarinath Kedarnath Temple Committee",
+  "times": "10am 5pm",
   "gamble": false
  },
  "amarnath https://www.jksasb.nic.in/": {
